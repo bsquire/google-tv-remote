@@ -305,16 +305,15 @@ APP_NAMES = {
 
 ## File / Directory Layout
 ```
-C:/code/mDNSRemote/
+<project_dir>/
     remote.py
     gui.py
     requirements.txt
-
-<project_dir>/.mdnsremote/
-    devices.json
-    192_168_x_x/
-        cert.pem
-        key.pem
+    .mdnsremote/
+        devices.json
+        192_168_x_x/
+            cert.pem
+            key.pem
 ```
 
 ---
