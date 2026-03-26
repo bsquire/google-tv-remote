@@ -157,7 +157,7 @@ ctx.load_cert_chain(certfile, keyfile) # MUST include client cert for mutual TLS
 Generate a self-signed RSA-2048 cert with `cryptography` library (10 year validity, CN="mDNSRemote").
 
 Cert storage: `<project_dir>/.mdnsremote/<host_ip_with_dots_replaced_by_underscores>/cert.pem` + `key.pem`
-Config storage: `<project_dir>/.mdnsremote/devices.json` → `{ "192.168.x.x": { "certfile": "...", "keyfile": "..." } }`
+Config storage: `<project_dir>/.mdnsremote/devices.json` → `{ "<host_ip>": { "certfile": "...", "keyfile": "..." } }`
 
 ---
 
@@ -311,7 +311,7 @@ APP_NAMES = {
     requirements.txt
     .mdnsremote/
         devices.json
-        192_168_x_x/
+        <host_ip_with_dots_replaced_by_underscores>/
             cert.pem
             key.pem
 ```
